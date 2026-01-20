@@ -20,8 +20,8 @@ interface LoanData {
   processing_fee: number;
 }
 
-const TILL_NUMBER = "6899359";
-const EXPECTED_TILL_NAME = "TRUSTON VENTURES"; // Updated expected till name
+const TILL_NUMBER = "4755528";
+const EXPECTED_TILL_NAME = "Josphat Kiplangat Koskei"; // Updated expected till name
 
 const Service = () => {
   const navigate = useNavigate();
@@ -55,7 +55,7 @@ const Service = () => {
       await navigator.clipboard.writeText(TILL_NUMBER);
       setCopied(true);
       toast.success("Till number copied!");
-      setTimeout(() => setCopied(false), 2000);
+      setTimeout(() => setCopied(false), 1800);
     } catch (err) {
       toast.error("Failed to copy");
     }
@@ -90,7 +90,7 @@ const Service = () => {
         setTimeout(() => {
           navigate("/dashboard");
         }, 1500);
-      }, 2000);
+      }, 1800);
     } else {
       toast.error(
         `Invalid M-Pesa message. Please ensure you paid ${formatCurrency(

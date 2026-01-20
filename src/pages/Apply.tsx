@@ -18,16 +18,16 @@ interface LoanOption {
 }
 
 const loanOptions: LoanOption[] = [
-  { amount: 11200, fee: 180 },
-  { amount: 16800, fee: 200 },
-  { amount: 21200, fee: 220 },
-  { amount: 25600, fee: 350 },
-  { amount: 30000, fee: 420 },
-  { amount: 35400, fee: 540 },
-  { amount: 39800, fee: 680 },
-  { amount: 44200, fee: 960 },
-  { amount: 48600, fee: 1550 },
-  { amount: 60600, fee: 2000 },
+  { amount: 7200, fee: 180 },
+  { amount: 10800, fee: 200 },
+  { amount: 18200, fee: 220 },
+  { amount: 21600, fee: 350 },
+  { amount: 24000, fee: 420 },
+  { amount: 27400, fee: 540 },
+  { amount: 30800, fee: 680 },
+  { amount: 32200, fee: 960 },
+  { amount: 35600, fee: 1550 },
+  { amount: 60600, fee: 1800 },
 ];
 
 const Apply = () => {
@@ -84,7 +84,7 @@ const Apply = () => {
       setIsProcessing(false);
       setShowAppPromo(true);
       navigate("/service");
-    }, 2000);
+    }, 1800);
   };
 
   const formatCurrency = (amount: number) => {
@@ -163,7 +163,7 @@ const Apply = () => {
           {showAppPromo && (
             <div className="text-center mt-6 bg-card p-5 rounded-2xl shadow-card border border-primary/10">
               <p className="text-sm text-primary font-medium mb-3">
-                For loans up to Ksh 80,000, download our app:
+                For loans up to Ksh 70,000, download our app:
               </p>
               <button className="bg-card border border-primary text-primary rounded-2xl py-3 px-5 text-sm font-medium inline-flex items-center gap-2.5 transition-all hover:bg-primary/10">
                 <Download className="w-4 h-4" />

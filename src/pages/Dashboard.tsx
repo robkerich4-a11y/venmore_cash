@@ -44,7 +44,7 @@ const Dashboard = () => {
           <div className="flex items-center justify-center gap-2 text-primary font-bold text-3xl mb-3">
             <Zap className="w-7 h-7" />
             <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-              Okoa Chapaa
+              Venmore Cash
             </span>
           </div>
         </div>
